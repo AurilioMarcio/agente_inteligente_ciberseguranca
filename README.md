@@ -1,4 +1,4 @@
-# agente_inteligente_ciberseguran-a-
+# agente_inteligente_cibersegurança
 Mentor de IA baseado no DIO Agent para aprender Segurança da Informação defensiva na prática, com modo tutor e laboratório local (agent/app.py).
 
 # 🛡️ Skill: Testes de Segurança (modo tutor)
